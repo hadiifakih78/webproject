@@ -1,0 +1,84 @@
+.App {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  color: #222;
+}
+
+.App-header {
+  background: #1a73e8;
+  color: white;
+  padding: 16px 20px;
+}
+
+.App-header h1 {
+  margin: 0 0 8px 0;
+  font-size: 20px;
+}
+
+.search-row input {
+  width: 320px;
+  max-width: 80vw;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(0,0,0,0.1);
+}
+
+.App-main {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.book-list {
+  flex: 1 1 0;
+}
+
+.cart {
+  width: 320px;
+  flex-shrink: 0;
+  border-left: 1px solid #eee;
+  padding-left: 20px;
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.book-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.book-cover {
+  width: 96px;
+  height: 135px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.book-meta h3 { margin: 0 0 6px 0; font-size: 16px }
+.book-meta .author { margin: 0 0 8px 0; color: #666; font-size: 13px }
+.book-meta .desc { font-size: 13px; color: #444; margin-bottom: 8px }
+.book-row { display:flex; justify-content:space-between; align-items:center; gap:8px }
+.book-row button { padding:6px 8px; border-radius:6px; border:1px solid #ccc; background:#f6f6f6 }
+
+.cart-items { display:flex; flex-direction:column; gap:12px; margin-top:8px }
+.cart-row { display:flex; justify-content:space-between; align-items:center; gap:8px }
+.cart-meta { flex:1 }
+.cart-controls { display:flex; align-items:center; gap:8px }
+.cart-controls input { width:56px }
+.cart-summary { margin-top:12px; display:flex; justify-content:space-between; align-items:center }
+.cart button { padding:8px 10px }
+
+.empty { color:#666 }
+
+.modal-backdrop { position:fixed; inset:0; background:rgba(0,0,0,0.35); display:flex; align-items:center; justify-content:center }
+.modal { background:white; padding:20px; border-radius:8px; width:320px }
+.modal-actions { display:flex; gap:8px; justify-content:flex-end; margin-top:12px }
+.modal-actions .muted { background:#f0f0f0 }
+
